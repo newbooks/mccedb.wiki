@@ -17,5 +17,6 @@ Development notes:
 * A calculation can be expanded to a MFE analysis
 * Search supports search key (pKa, PDB, method etc) and operator (=, <, > etc) and value.
 * Refine options on left panel after initial search.
+* Web interface should not have write permission on database backend.
 
 
